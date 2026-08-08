@@ -1,0 +1,6 @@
+{
+  "name": "Daily Diary",
+  "description": "A cozy, personal notebook diary app with AI entry enhancement, to-do lists, birthday reminders, and app lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

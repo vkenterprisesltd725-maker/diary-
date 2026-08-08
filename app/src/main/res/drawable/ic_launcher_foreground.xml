@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Book Shadow -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M28,26h54v58h-54z" />
+    <!-- Book Outer Cover -->
+    <path
+        android:fillColor="#E8D5B7"
+        android:pathData="M26,24h52c2.2,0 4,1.8 4,4v52c0,2.2 -1.8,4 -4,4H26c-2.2,0 -4,-1.8 -4,-4V28c0,-2.2 1.8,-4 4,-4z" />
+    <!-- Inner Pages -->
+    <path
+        android:fillColor="#FDF8F0"
+        android:pathData="M30,28h44v48H30z" />
+    <!-- Left Ribbon / Bookmark -->
+    <path
+        android:fillColor="#8B7355"
+        android:pathData="M40,24v30l5,-4l5,4V24z" />
+    <!-- Gold Cover Accent Star / Emblem -->
+    <path
+        android:fillColor="#5D4E37"
+        android:pathData="M52,48h18v3H52z M52,55h14v3H52z M52,62h18v3H52z" />
+</vector>
